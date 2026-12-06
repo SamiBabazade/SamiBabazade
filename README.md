@@ -1,39 +1,45 @@
 # Hi, I'm Sami Babazade 👋
 
-### Economics Student | Aspiring Data Analyst
+### Economics Student | Data Analytics & Technical Marketing Operations
 
-I am an Economics student at **Baku State University (BDU)** with a strong interest in **Data Analytics, Business Intelligence, and economic research**. I enjoy working with data, identifying patterns, and turning information into clear insights that can support better decisions.
+I am an Economics student at **Baku State University (BDU)** with a strong interest in data analytics, business operations, and technology. I enjoy organizing information, working with spreadsheets, analyzing data, and using digital tools to solve practical problems.
 
-I am building my technical and analytical skills through academic studies, professional training, and hands-on practice. My goal is to combine my understanding of economics with data analysis tools to solve real-world business problems.
+I am building a portfolio that combines my analytical background with practical business-focused projects. I am particularly interested in roles where data, marketing operations, and technology come together.
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 Studying **Economics** at Baku State University
-- 📊 Interested in **Data Analytics, Business Analysis, and Business Intelligence**
-- 🏅 Completed the **Data Analytics program at Innab Business School** with an overall score of **93/100**
+- 📊 Completed the **Data Analytics program at Innab Business School** with an overall score of **93/100**
 - 🤝 Participated in the **BDU Volunteer Experience Program**
-- 🔍 Interested in exploring how data can explain business performance and economic trends
-- 🌱 Continuously improving my skills through practice and personal projects
+- 📈 Interested in data analysis, business intelligence, reporting, and marketing operations
+- 🤖 Regularly use AI tools such as ChatGPT to support research, problem-solving, and productivity
+- 🌱 Continuously developing my technical skills through coursework and hands-on projects
 
-## 🛠️ Tools & Technologies
+## 🛠️ Skills & Tools
 
-| Area | Tools |
+| Area | Skills / Tools |
 |---|---|
+| Spreadsheets & Reporting | Microsoft Excel, Google Sheets |
+| Data Analysis | Data cleaning, exploratory analysis, descriptive statistics |
 | Programming | Python |
 | Databases | SQL |
-| Spreadsheets | Microsoft Excel |
-| Data Visualization | Power BI |
-| Analytical Foundations | Statistics, Data Analysis, Economic Analysis |
+| Data Visualization | Power BI, Matplotlib |
+| AI Productivity Tools | ChatGPT and other AI assistants |
+| Business Foundations | Economics, analytical thinking, structured problem-solving |
 
 ### Technologies I'm Developing
+
+I am currently learning more about **digital marketing operations**, including Meta Business Suite, advertising platforms, API fundamentals, domains, DNS, and hosting. These are learning areas rather than professional experience.
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/AI_Tools-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI tools" />
 </p>
 
 ## 🎓 Education & Certification
@@ -50,36 +56,33 @@ I am building my technical and analytical skills through academic studies, profe
 **Baku State University (BDU)**  
 Bachelor's studies in Economics
 
-## 📈 Areas of Interest
+## 📂 Featured Project
 
-- **Data Analysis:** Cleaning, exploring, and interpreting datasets
-- **Business Intelligence:** Creating reports and dashboards to communicate insights
-- **Statistics:** Applying statistical concepts to understand data and trends
-- **Economic Analysis:** Connecting economic theory with real-world data
-- **Problem Solving:** Using structured and evidence-based approaches to answer questions
+### [Sales Data Analysis with Python](https://github.com/SamiBabazade/python-sales-data-analysis)
 
-## 🚀 What I'm Working On
+A beginner-to-intermediate portfolio project analyzing a synthetic sales dataset with Python, Pandas, and Matplotlib.
 
-I am currently focused on strengthening my practical experience and building a portfolio that demonstrates my analytical skills. I plan to work on projects involving:
+- Cleaned and explored a 40-record dataset
+- Analyzed revenue by product, category, region, and month
+- Calculated business KPIs and created visualizations
+- Documented findings, limitations, and recommendations
 
-- Python-based data cleaning and exploratory data analysis
-- SQL queries for extracting and analyzing information
-- Excel analysis, formulas, and reporting
-- Power BI dashboards and data visualization
-- Economics-related research and statistical analysis
+The dataset is synthetic and used for learning and demonstration.
 
-As I complete projects, I will add them to my repositories with clear explanations, methods, and results.
+## 🎯 Current Learning Focus
 
-## 🎯 Career Goals
-
-My goal is to gain practical experience in data analytics or business analysis, contribute to data-driven projects, and continue developing the skills needed to turn raw data into meaningful business insights.
+- Improving spreadsheet reporting and dashboard skills with Excel and Google Sheets
+- Building practical data analysis projects with Python and SQL
+- Learning the fundamentals of digital advertising and marketing operations
+- Understanding APIs, integrations, domains, DNS, and hosting
+- Using AI tools responsibly to improve research and workflow efficiency
 
 ## 🤝 Let's Connect
 
-I'm open to learning opportunities, collaborative projects, and connecting with people interested in **economics, data analytics, and technology**.
+I'm open to junior opportunities, internships, learning experiences, and collaborative projects in data analytics, business operations, and technical marketing.
 
 - GitHub: [@SamiBabazade](https://github.com/SamiBabazade)
 
 ---
 
-*“Turning data into insights, and insights into better decisions.”*
+*Learning continuously. Building practical projects. Turning data into useful decisions.*
